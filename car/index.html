@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUTOVERVE — Ankush Pundeer</title>
+  <link rel="shortcut icon" href="image/icon.svg" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="main" id="home">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <source src="image/main video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay"></div>
+
+    <nav class="nav">
+      <a href="#home" class="brand">AUTOVERVE</a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#inventory">Inventory</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <button class="search-btn" type="button" aria-label="Search">
+          <i class="ri-search-line"></i>
+        </button>
+
+        <button class="test-drive-btn" type="button">Book a Test Drive</button>
+
+        <button class="menu-btn" type="button" id="menuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="small-title hero-anim">PREMIUM CARS. EXCEPTIONAL JOURNEYS.</p>
+      <h1 id="head" class="hero-anim">FIND YOUR DREAM CAR</h1>
+    </div>
+  </div>
+
+  <section class="secondp" id="about">
+    <p class="section-label reveal">EXPLORE BY CATEGORY</p>
+    <h2 class="h2 reveal">Browse by Type</h2>
+
+    <div class="on">
+      <div class="browse reveal" data-category="SUV">
+        <i class="ri-roadster-line"></i>
+        <h3>SUV</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Sedan">
+        <i class="ri-car-line"></i>
+        <h3>Sedan</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Hatchback">
+        <i class="ri-car-washing-line"></i>
+        <h3>Hatchback</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Coupe">
+        <i class="ri-steering-2-line"></i>
+        <h3>Coupe</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Hybrid">
+        <i class="ri-charging-pile-2-line"></i>
+        <h3>Hybrid</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Convertible">
+        <i class="ri-open-arm-line"></i>
+        <h3>Convertible</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Van">
+        <i class="ri-bus-line"></i>
+        <h3>Van</h3>
+      </div>
+
+      <div class="browse reveal" data-category="Truck">
+        <i class="ri-truck-line"></i>
+        <h3>Truck</h3>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="blue reveal">
+        <p class="card-label">PREMIUM SELECTION</p>
+        <h3>Are You Looking<br />For a Car?</h3>
+        <p>We are committed to providing our customers with exceptional vehicles and service.</p>
+        <button class="btns" type="button">
+          Get Started
+          <i class="ri-arrow-right-line"></i>
+        </button>
+      </div>
+
+      <div class="pink reveal">
+        <p class="card-label">PERSONALIZED SERVICE</p>
+        <h3>Do You Want to<br />Sell a Car?</h3>
+        <p>We offer a simple, hassle-free process to get the best value for your vehicle.</p>
+        <button class="btns" type="button">
+          Get Started
+          <i class="ri-arrow-right-line"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="next" id="inventory">
+    <p class="section-label reveal">POPULAR CHOICES</p>
+    <h2 class="reveal">The Most Searched Cars</h2>
+
+    <div class="tab reveal" id="inventoryTabs">
+      <button type="button" class="active" data-filter="In Stock">In Stock</button>
+      <button type="button" data-filter="Sedan">Sedan</button>
+      <button type="button" data-filter="SUV">SUV</button>
+      <button type="button" data-filter="Convertible">Convertible</button>
+    </div>
+
+    <div class="boxs" id="carList">
+      <div class="box reveal" data-type="SUV">
+        <div class="car-image">
+          <img src="https://images.pexels.com/photos/19726548/pexels-photo-19726548.jpeg" alt="BMW X5" />
+          <button class="heart-btn" type="button" aria-label="Add BMW X5 to favorites">
+            <i class="ri-heart-line"></i>
+          </button>
+        </div>
+        <div class="car-info">
+          <div>
+            <h4>BMW X5</h4>
+            <p>$72,000</p>
+          </div>
+          <button class="car-arrow" type="button" aria-label="View BMW X5">
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="box reveal" data-type="Sedan">
+        <div class="car-image">
+          <img src="https://images.pexels.com/photos/8673535/pexels-photo-8673535.jpeg" alt="Mercedes-Benz C-Class" />
+          <button class="heart-btn" type="button" aria-label="Add Mercedes-Benz C-Class to favorites">
+            <i class="ri-heart-line"></i>
+          </button>
+        </div>
+        <div class="car-info">
+          <div>
+            <h4>Mercedes-Benz C-Class</h4>
+            <p>$58,000</p>
+          </div>
+          <button class="car-arrow" type="button" aria-label="View Mercedes-Benz C-Class">
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="box reveal" data-type="SUV">
+        <div class="car-image">
+          <img src="https://images.pexels.com/photos/17888846/pexels-photo-17888846.jpeg" alt="Audi Q7" />
+          <button class="heart-btn" type="button" aria-label="Add Audi Q7 to favorites">
+            <i class="ri-heart-line"></i>
+          </button>
+        </div>
+        <div class="car-info">
+          <div>
+            <h4>Audi Q7</h4>
+            <p>$65,000</p>
+          </div>
+          <button class="car-arrow" type="button" aria-label="View Audi Q7">
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="box reveal" data-type="Convertible">
+        <div class="car-image">
+          <img src="https://images.pexels.com/photos/5120119/pexels-photo-5120119.jpeg" alt="Porsche 911" />
+          <button class="heart-btn" type="button" aria-label="Add Porsche 911 to favorites">
+            <i class="ri-heart-line"></i>
+          </button>
+        </div>
+        <div class="car-info">
+          <div>
+            <h4>Porsche 911</h4>
+            <p>$129,000</p>
+          </div>
+          <button class="car-arrow" type="button" aria-label="View Porsche 911">
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="the" id="services">
+    <h2 class="reveal">Why Choose Us?</h2>
+    <div class="four">
+      <div class="feature-card reveal">
+        <i class="ri-money-dollar-circle-line"></i>
+        <h3>Special Financing Offers</h3>
+        <p>Flexible payment plans and competitive rates to make your dream car a reality.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="ri-shield-check-line"></i>
+        <h3>Trusted Car Dealership</h3>
+        <p>Verified, high-quality vehicles with complete history reports and support.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="ri-price-tag-3-line"></i>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden fees. Clear pricing and honest information on every vehicle.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <i class="ri-tools-line"></i>
+        <h3>Expert Car Service</h3>
+        <p>Experienced technicians keep your car in top condition with genuine parts.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="last" id="contact">
+    <div class="footer-main">
+      <div class="footer-brand reveal">
+        <h3>AUTOVERVE</h3>
+        <p>Drive Your Next Chapter</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+          <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+        </div>
+      </div>
+
+      <div class="LINK reveal">
+        <h4>QUICK LINKS</h4>
+        <a href="#home">Home</a>
+        <a href="#inventory">Inventory</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="LINKA reveal">
+        <h4>GET IN TOUCH</h4>
+        <p><i class="ri-phone-line"></i>+91 98765 43210</p>
+        <p><i class="ri-map-pin-line"></i>New Delhi, India</p>
+        <p><i class="ri-mail-line"></i>hello@autoverve.com</p>
+      </div>
+
+      <div class="LINKB reveal">
+        <h4>SUBSCRIBE</h4>
+        <p>Get the latest updates on new arrivals and offers.</p>
+        <form class="subscribe" id="subscribeForm">
+          <input type="email" placeholder="Your email address" aria-label="Your email address" required />
+          <button type="submit" aria-label="Subscribe">
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Autoverve. All rights reserved.</p>
+      <div>
+        <a href="#home">Made By</a>
+        <span>|</span>
+        <a href="#home">Ankush Pundeer</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <img src="image/noused.png" alt="Roamora homepage preview" class="preview-img" />
+  <img src="image/noused1.png" alt="Roamora homepage preview" class="preview-img1" />
+
+
+  <script src="script.js"></script>
+</body>
+</html>
